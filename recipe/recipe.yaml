@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "1.3.0"
+  version: "1.4.0"
 
 package:
   name: django-lasuite
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/d/django-lasuite/django_lasuite-${{ version }}.tar.gz
-  sha256: 7927de4575338258ffd640f3153b301c66593c79cc6af3d221c93ce684ca99b0
+  sha256: b90562f6143c3f382c6f6279cd265ef761ffc2fd9d97adac1b4dcfc0fcfc12aa
 
 build:
   number: 0
